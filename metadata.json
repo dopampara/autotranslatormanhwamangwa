@@ -1,0 +1,6 @@
+{
+  "name": "InkShift — Студия перевода манхвы и манги",
+  "description": "Интерактивный редактор сканлейта: нейросетевое распознавание текста (OCR), умная очистка баблов, перевод, ручная правка типографики и экспорт глав в PDF, CBZ и PNG.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
